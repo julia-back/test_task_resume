@@ -436,4 +436,4 @@ typing-extensions = ">=4.12.0"
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.12"
-content-hash = "d5d47405ce059c80ce98fb54aa783d85d1f965cf01eed1e65b31e1b4425085b3"
+content-hash = "9f227e934c0a28eabc121975340122e40da577fe9b90bdeef170b8bbe23198a8"
