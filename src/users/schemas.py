@@ -7,3 +7,11 @@ class UserBase(BaseModel):
 
 class UserCreate(UserBase):
     password: str
+
+
+class UserInDB(UserBase):
+    hashed_password: str
+    is_active: bool
+
+    class Config:
+        orm_mode = True
